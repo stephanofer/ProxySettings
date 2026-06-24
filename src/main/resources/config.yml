@@ -1,0 +1,18 @@
+config-version: 1
+
+database:
+  host: "127.0.0.1"
+  port: 3306
+  database: "hera_network"
+  username: "root"
+  password: ""
+  table-prefix: "nps_"
+  pool:
+    maximum-pool-size: 6
+    minimum-idle: 1
+
+settings:
+  default-language: "es"
+  detect-client-locale: true
+  cache-cleanup-on-disconnect: true
+  cache-maximum-size: 50000

@@ -1,0 +1,22 @@
+[versions]
+velocity-api = "3.5.0-SNAPSHOT"
+craftkit-database = "1.1.0"
+boosted-yaml = "1.3.7"
+caffeine = "3.2.4"
+adventure = "4.25.0"
+shadow = "9.0.2"
+
+idea-ext = "1.4.1"
+
+[libraries]
+velocity-api = { module = "com.velocitypowered:velocity-api", version.ref = "velocity-api" }
+craftkit-database = { module = "com.hera.craftkit:craftkit-database", version.ref = "craftkit-database" }
+boosted-yaml = { module = "com.stephanofer.boostedyaml:boosted-yaml", version.ref = "boosted-yaml" }
+caffeine = { module = "com.github.ben-manes.caffeine:caffeine", version.ref = "caffeine" }
+adventure-api = { module = "net.kyori:adventure-api", version.ref = "adventure" }
+adventure-minimessage = { module = "net.kyori:adventure-text-minimessage", version.ref = "adventure" }
+adventure-plain = { module = "net.kyori:adventure-text-serializer-plain", version.ref = "adventure" }
+
+[plugins]
+idea-ext = { id = "org.jetbrains.gradle.plugin.idea-ext", version.ref = "idea-ext" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }

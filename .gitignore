@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+.atl/
+build/
+target/
+out/
+*.iml
+
+adventure/
+boosted-yaml/
+caffeine/
